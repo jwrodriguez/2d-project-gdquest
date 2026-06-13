@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bobekvay4avi4"]
+
+[ext_resource type="PackedScene" uid="uid://ogik4s70pgwl" path="res://characters/slime/slime.tscn" id="1_ckgw1"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_o0l1c"]
+radius = 29.0
+height = 90.0
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=942145365]
+
+[node name="Slime" parent="." unique_id=2008890567 instance=ExtResource("1_ckgw1")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1331209708]
+position = Vector2(0, -35)
+scale = Vector2(2.2799993, 1.1658491)
+shape = SubResource("CapsuleShape2D_o0l1c")

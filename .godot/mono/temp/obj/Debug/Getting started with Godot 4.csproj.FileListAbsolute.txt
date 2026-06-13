@@ -1,0 +1,17 @@
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\bin\Debug\Getting started with Godot 4.deps.json
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\bin\Debug\Getting started with Godot 4.runtimeconfig.json
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\bin\Debug\Getting started with Godot 4.dll
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\bin\Debug\Getting started with Godot 4.pdb
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\bin\Debug\GodotSharp.dll
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\Getting started with Godot 4.csproj.AssemblyReference.cache
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\Getting started with Godot 4.GeneratedMSBuildEditorConfig.editorconfig
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\Getting started with Godot 4.AssemblyInfoInputs.cache
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\Getting started with Godot 4.AssemblyInfo.cs
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\Getting started with Godot 4.csproj.CoreCompileInputs.cache
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\Getting .B851D4ED.Up2Date
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\Getting started with Godot 4.dll
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\refint\Getting started with Godot 4.dll
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\Getting started with Godot 4.pdb
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\Getting started with Godot 4.genruntimeconfig.cache
+D:\GodotProjects\rougelite\2d-project-assets\.godot\mono\temp\obj\Debug\ref\Getting started with Godot 4.dll

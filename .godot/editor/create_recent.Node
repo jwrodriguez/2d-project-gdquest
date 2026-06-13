@@ -1,0 +1,6 @@
+CollisionShape2D
+CharacterBody2D
+Node2D
+LightmapGI
+StaticBody2D
+ColorRect
